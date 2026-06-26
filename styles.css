@@ -1,0 +1,40 @@
+@font-face {
+    font-family: "IranYekan";
+    src: url("./fonts/Qs_Iranyekan medium.ttf") format("ttf");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "IranYekan";
+    src: url("./fonts/Qs_Iranyekan bold.ttf") format("ttf");
+    font-weight: bold;
+}
+
+body {
+    font-family: "IranYekan", sans-serif;
+}
+
+
+
+
+
+
+.tall{
+    height:1000px
+}
+
+.menu li{
+    margin:15px
+}
+
+.menu li hr{
+    margin:  0 5px 0 5px;
+}
+
+.show{
+    display:'block';
+}
+
+*{
+   box-sizing: 'border-box'
+}
